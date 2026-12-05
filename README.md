@@ -4,7 +4,7 @@ A simple desktop calculator built with **Python** and **PyQt5**.
 
 ## Overview
 
-The app combines functions, loops and PyQt5’s core widgets. Behind the interface, the calculation logic takes the user’s input, processes it and displays the correct result on screen.
+The app combines functions, loops and PyQt5's core widgets. Behind the interface, the calculation logic takes the user's input, processes it and displays the correct result on screen.
 
 ## What I learned
 
@@ -18,4 +18,4 @@ At first the number of new terms and structures made it hard to follow, but as I
 
 ## Tech stack
 
-Python · PyQt5
+Python, PyQt5
